@@ -1,7 +1,7 @@
 # Simple Interest Calculator
 
 ## Description
-The Simple Interest Calculator is a simple tool that calculates the interest earned or paid on a principal amount over a specific period of time at a fixed interest rate.
+The Simple Interest Calculator is a simple tool that calculates the interest earned or paid on a principal amount over a specific period of time at a fixed interest rate. This is demo for pull request.
 
 ## Formula
 Simple Interest is calculated using the following formula:
